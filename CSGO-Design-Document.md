@@ -16,11 +16,17 @@ By default: ‘W’ moves forward, ‘A’ moves left, ‘S’ moves backwards a
 
 ![csgo first person view](https://csspy.com/wp-content/uploads/2020/04/Player-using-an-AWP.jpg)
 
-The game’s rules will also simple: when the player joins a multiplayer match, they will be put into a team of either Counter-Terrorists (CT) or Terrorists (T) with 4 other players. 
+The game’s rules will also simple: when the player joins a multiplayer match, they will be put into a team of either Counter-Terrorists (represented in blue) or Terrorists (represented in yellow) with 4 other players. 
+
+![image of csgo's scoreboard](https://i.imgur.com/5c4gBZB.png)
 
 In the game map, there will be two bombsites called A and B that the Terrorists will attempt to plant a bomb in and destroy. The win the game, the Terrorists have to either plant the bomb at either sites and wait for it to count down or they can kill all the Counter-Terrorists. For the Counter-Terrorists to win the game, they have to either defuse the bomb if it has been planted or they can kill all the Terrorists.
 
-![image of csgo's scoreboard](https://i.imgur.com/5c4gBZB.png)
+![game map example with A and B bombsites](https://guides.gamepressure.com/static/mapy/en/gfx/map_2103.jpg)
+
+![b site](https://pbs.twimg.com/media/DLzukr4UMAAexyU.jpg:large)
+
+![a site](https://cdn.mos.cms.futurecdn.net/gYKzaS5GhGWqpiDjsb44jM-1200-80.jpg)
 
 The gameplay will consist of players fighting with other players with varying types of firearms and equipment. Thus, the game would require different weapon sounds for each weapon as well as weapon animations for shooting and reloading. Not only that, the game would also require textures and models for the weapons. Rules would be needed in order to balance the weapons, for example sniper rifles can hit hard but follow up shots as well as reloads are slowed down to prevent them from outclassing other weapon categories on top of being expensive to buy.
 
