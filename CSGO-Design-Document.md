@@ -10,6 +10,35 @@ Welcome to the CounterStrikeGO wiki!
 
 ***
 
+**3. Game screens and flow**
+
+[[images/main menu.jpg]]
+> _Figure 1:Main menu_
+
+[[images/game screen flow.jpg]]
+> _Figure 2_
+
+[[images/play.jpg]]
+> _Figure 3:Play_
+
+[[images/inventory.jpg]]
+> _Figure 4:Inventory_
+
+[[images/matches.jpg]]
+> _Figure 5:Watch matches and tournament_
+
+[[images/settings.jpg]]
+> _Figure 6:Settings menu_
+
+***
+
+**4. User Interface**
+
+The Main menu of the game is shown in figure 1. The main menu consists of 6 buttons on the left and it is stated in figure 2, The button starting from the top is Play follow by Looking for play, Inventory, watch matches and tournament, Settings menu, Quit.
+The user can choose Play to start a game, Inventory to check their items, watch matches or tournaments, change their settings in settings menu or they can exit the game by selecting the quit button.
+
+***
+
 **5. Gameplay**
 
 The basic mechanics of Counter-Strike Global Offensive is simple. As the game is a 3D first-person shooter, the player will experience the game through their character. To move around in the environment, the player uses the movement keys on their keyboard.
