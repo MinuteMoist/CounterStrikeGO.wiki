@@ -8,6 +8,8 @@ Welcome to the CounterStrikeGO wiki!
 
 **4. User Interface**
 
+***
+
 **5. Gameplay**
 
 The basic mechanics of Counter-Strike Global Offensive is simple. As the game is a 3D first-person shooter, the player will experience the game through their character. To move around in the environment, the player uses the movement keys on their keyboard.
@@ -33,4 +35,19 @@ The gameplay will consist of players fighting with other players with varying ty
 ![csgo's weapon buy menu](https://csspy.com/wp-content/uploads/2020/02/CSGO-Buy-Menu-Update.jpg)
 
 
+***
+
+
 **6. Assets**
+
+The assets that are needed include:
+
+* Distinct shooting and reloading sounds for each available weapon in the game
+* Footstep sounds for characters walking and running
+* Textures for props and surfaces within the game world
+* Clean fonts for the UI that are easy to read
+* Models for the players, objects in the environment and weapons
+* Explosion sounds for both large and small explosions
+* Sounds for when the bomb is being planted and for when the bomb is counting down
+* Music that plays in the background when starting the game as well as when the bomb is planted
+* Sounds to indicate feedback when the player mouses over or clicks a UI element.
