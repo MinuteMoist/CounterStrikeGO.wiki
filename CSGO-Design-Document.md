@@ -1,8 +1,32 @@
 Welcome to the CounterStrikeGO wiki!
 
 **1. Team and Title Details**
+# Game Title : Counter Strike Global Offensive (CSGO)
+## The Team
+The team consists of three person who are Ho Kah Ming, Ling Chern Yung and Timothy Chew Wen Kiat. Here below are their details:
+
+**Ho Kah Ming**
+
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/188146905@N04/50375340988/in/dateposted-public/" title="IMG_6308"><img src="https://live.staticflickr.com/65535/50375340988_8a1b1b674b_m.jpg" width="240" height="160" alt="IMG_6308"></a>
+
+My name is Ho Kah Ming, 20 years old, currently a final year student in Swinburne University of Technology Sarawak pursuing Bachelor of Computer Science majoring in Cyber Security. 
+
+**Ling Chern Yung**
+
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/188146905@N04/50376229237/in/dateposted-public/" title="WhatsApp Image 2020-09-24 at 01.48.25"><img src="https://live.staticflickr.com/65535/50376229237_e3cfbaec5a_m.jpg" width="180" height="240" alt="WhatsApp Image 2020-09-24 at 01.48.25"></a>
+
+My name is Ling Chern Yung, 21 years old, currently a final year student in Swinburne University of Technology Sarawak pursuing Bachelor of Computer Science majoring in Cyber Security.
+
+**Timothy Chew Wen Kiat**
+
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/188146905@N04/50375832141/in/dateposted-public/" title="WhatsApp Image 2020-09-24 at 00.09.24"><img src="https://live.staticflickr.com/65535/50375832141_150a136e0d_t.jpg" width="180" height="240" alt="WhatsApp Image 2020-09-24 at 00.09.24"></a>
+
+My name is Timothy Chew Wen Kiat, 21 years old, currently a final year student in Swinburne University of Technology pursuing Bachelor Of Computer Science majoring in Cyber Security.
+
 
 **2. Overview of the gameplay**
+
+Counter Strike : Global Offensive (CSGO)  is a team based first person shooter game with most of the gameplay elements taken from the original Counter-Strike which was launched in 1999. However the general idea of the game is still the same where two teams are to compete in multiple rounds of objective-based game modes to win enough rounds to win the match. Unlike the original Counter Strike that was launched in 1999, CSGO has tweaked the mechanics of the game engine as well as added game modes such as competitive game mode , casual game mode,  arms race and many more.
 
 **3. Game screens and flow**
 
